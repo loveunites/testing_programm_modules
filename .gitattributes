@@ -1,0 +1,4 @@
+*.pdf binary
+*.xlsx binary
+*.pptx binary
+lab-01-dns/measurements/Lighthouse.* linguist-generated=true -diff -text
